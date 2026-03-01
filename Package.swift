@@ -5,6 +5,9 @@ import PackageDescription
 
 let package = Package(
     name: "BGNetwork",
+    platforms: [
+            .iOS(.v16) // This line specifies the minimum iOS version
+    ],
     products: [
         // Products define the executables and libraries a package produces, making them visible to other packages.
         .library(
